@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Tela inicial</title>
+
+    <!-- Google Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Ícones FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body class="min-h-screen flex flex-col md:flex-row">
+
+    <!-- Barra Lateral -->
+    <aside
+        class="w-full md:w-64 bg-[#1a1714] border-b-2 md:border-b-0 md:border-r-2 border-[#4a3c28] p-4 flex flex-col justify-between shrink-0">
+        <section aria-label="Identidade e Perfil">
+            <header class="flex items-center gap-3 pb-4 border-b border-[#4a3c28]">
+                <span
+                    class="w-10 h-10 rounded bg-[#2b2116] border border-[#c89d54] flex items-center justify-center text-[#f59e0b]">
+                    <i class="fa-solid fa-shield-halved text-lg" aria-hidden="true"></i>
+                </span>
+                <div>
+                    <h1 class="font-rpg text-base font-bold tracking-wider text-[#f3e5ab] leading-tight">FINTECH QUEST
+                    </h1>
+                    <p class="text-[10px] tracking-[0.2em] text-[#a8987a] uppercase">Arcane Bank</p>
+                </div>
+            </header>
+
+            <!-- Card do Usuário -->
+            <article class="mt-4 rpg-panel p-3 text-center">
+                <figure class="relative w-16 h-16 mx-auto">
+                    <span
+                        class="w-full h-full rounded border-2 border-[#c89d54] bg-[#2a231d] flex items-center justify-center">
+                        <i class="fa-solid fa-user-shield text-3xl text-[#d4af37]" aria-hidden="true"></i>
+                    </span>
+                    <figcaption
+                        class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-[#2b1d12] border border-[#c89d54] text-[#f3e5ab] text-[10px] font-bold px-2 py-0.5 rounded whitespace-nowrap">
+                        NÍVEL 14
+                    </figcaption>
+                </figure>
+
+                <h2 class="font-rpg text-xs font-bold text-[#f3e5ab] mt-3 tracking-wide">GUERREIRO_FINANCEIRO</h2>
+                <p class="text-[11px] text-[#c89d54]">Poupador de Ouro</p>
+
+                <!-- Barra de Experiência -->
+                <div class="mt-3">
+                    <progress value="720" max="1200" class="w-full h-2 rounded-full overflow-hidden"></progress>
+                    <p class="text-[10px] text-[#a8987a] mt-1">720 / 1200 XP</p>
+                </div>
+            </article>
+
+            <!-- Menu Principal -->
+            <nav aria-label="Menu Principal" class="mt-5">
+                <ul class="space-y-1.5">
+                    <li>
+                        <a href="#" aria-current="page"
+                            class="flex items-center gap-3 px-3 py-2.5 rounded bg-[#2d2419] border border-[#c89d54] text-[#f3e5ab]">
+                            <i class="fa-solid fa-table-columns text-[#f59e0b] w-4 text-center" aria-hidden="true"></i>
+                            <span class="text-xs font-semibold">Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-3 py-2 rounded hover:bg-[#241e18] text-[#b8aa90] transition">
+                            <i class="fa-solid fa-scroll text-[#8c7a5b] w-4 text-center" aria-hidden="true"></i>
+                            <span>
+                                <strong class="block text-xs font-medium leading-none">Metas</strong>
+                                <small class="text-[10px] text-[#78684e]">Missões</small>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-3 py-2 rounded hover:bg-[#241e18] text-[#b8aa90] transition">
+                            <i class="fa-solid fa-skull text-[#8c7a5b] w-4 text-center" aria-hidden="true"></i>
+                            <span>
+                                <strong class="block text-xs font-medium leading-none">Dívidas</strong>
+                                <small class="text-[10px] text-[#78684e]">Chefões</small>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-3 py-2 rounded hover:bg-[#241e18] text-[#b8aa90] transition">
+                            <i class="fa-solid fa-coins text-[#8c7a5b] w-4 text-center" aria-hidden="true"></i>
+                            <span>
+                                <strong class="block text-xs font-medium leading-none">Investimentos</strong>
+                                <small class="text-[10px] text-[#78684e]">Inventário</small>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-3 py-2 rounded hover:bg-[#241e18] text-[#b8aa90] transition">
+                            <i class="fa-solid fa-right-left text-[#8c7a5b] w-4 text-center" aria-hidden="true"></i>
+                            <span>
+                                <strong class="block text-xs font-medium leading-none">Transações</strong>
+                                <small class="text-[10px] text-[#78684e]">Pix / Extrato Financeiro</small>
+                            </span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#"
+                            class="flex items-center gap-3 px-3 py-2 rounded hover:bg-[#241e18] text-[#b8aa90] transition">
+                            <i class="fa-solid fa-trophy text-[#8c7a5b] w-4 text-center" aria-hidden="true"></i>
+                            <span>
+                                <strong class="block text-xs font-medium leading-none">Conquistas</strong>
+                                <small class="text-[10px] text-[#78684e]">Achievements</small>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+
+        <!-- Rodapé da Barra Lateral -->
+        <footer class="pt-4 mt-4 border-t border-[#4a3c28]">
+            <a href="#"
+                class="flex items-center gap-3 px-3 py-2 rounded hover:bg-[#241e18] text-[#b8aa90] text-xs transition">
+                <i class="fa-solid fa-gear text-[#8c7a5b] w-4 text-center" aria-hidden="true"></i>
+                <span>Configurações</span>
+            </a>
+        </footer>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+        <!-- CABEÇALHO SUPERIOR (Resumo Patrimonial) -->
+        <header
+            class="bg-[#1a1714] border-b-2 border-[#4a3c28] px-4 lg:px-6 py-3 flex flex-wrap items-center justify-between gap-4">
+            <!-- Saldo Principal -->
+            <section aria-label="Saldo Total"
+                class="flex items-center gap-3 bg-[#12100e] border border-[#6e5735] px-4 py-2 rounded">
+                <i class="fa-solid fa-coins text-[#f59e0b]" aria-hidden="true"></i>
+                <p class="font-rpg text-lg lg:text-xl font-bold text-[#f3e5ab]">R$ 14.850,00</p>
+            </section>
+
+            <!-- Indicadores Rápidos (Poupança, Investido, Gemas -->
+            <dl class="flex flex-wrap items-center gap-6 text-sm">
+                <div>
+                    <dt class="text-[11px] text-[#a8987a]">Poupança:</dt>
+                    <dd class="font-semibold text-[#f3e5ab]">R$ 8.200</dd>
+                </div>
+                <div>
+                    <dt class="text-[11px] text-[#a8987a]">Investido:</dt>
+                    <dd class="font-semibold text-[#f3e5ab]">R$ 6.650</dd>
+                </div>
+                <div>
+                    <dt class="text-[11px] text-[#a8987a]">Gemas / Pontos:</dt>
+                    <dd class="font-semibold text-[#f59e0b] flex items-center gap-1.5">
+                        <i class="fa-solid fa-gem text-xs" aria-hidden="true"></i> 4,500 GP
+                    </dd>
+                </div>
+            </dl>
+
+            <!-- Ações do Usuário -->
+            <section aria-label="Notificações e Status" class="flex items-center gap-2">
+                <button type="button" aria-label="Notificações"
+                    class="w-9 h-9 rounded bg-[#241e18] border border-[#5c492e] text-[#d4af37] hover:border-[#c89d54] transition">
+                    <i class="fa-solid fa-bell" aria-hidden="true"></i>
+                </button>
+                <span class="px-2.5 py-1 rounded bg-[#241e18] border border-[#5c492e] text-center leading-tight">
+                    <small class="block text-[9px] text-[#a8987a] uppercase">Nível</small>
+                    <strong class="text-xs text-[#f3e5ab]">14</strong>
+                </span>
+            </section>
+        </header>
+
+        <!-- GRADE DO DASHBOARD -->
+        <main class="p-4 lg:p-6 grid grid-cols-1 xl:grid-cols-12 gap-6">
+
+            <!-- COLUNA ESQUERDA (Jornada + Missões) -->
+            <div class="xl:col-span-7 flex flex-col gap-6">
+
+                <!-- SEÇÃO 1: A JORNADA FINANCEIRA -->
+                <section aria-labelledby="titulo-jornada" class="rpg-panel overflow-hidden">
+                    <header class="rpg-panel-header px-4 py-3 flex items-center gap-2">
+                        <i class="fa-solid fa-khanda text-[#c89d54]" aria-hidden="true"></i>
+                        <h2 id="titulo-jornada" class="font-rpg text-sm font-bold text-[#f3e5ab] tracking-wide">A
+                            Jornada Financeira</h2>
+                    </header>
+
+                    <div class="p-4 lg:p-5 space-y-5">
+                        <!-- Meta Principal -->
+                        <article class="text-center space-y-2">
+                            <p class="text-xs text-[#e6dcc8]">
+                                Meta Principal: <strong class="text-[#f3e5ab]">Reserva de Emergência - R$ 10.000 / R$
+                                    12.000</strong>
+                            </p>
+                            <progress value="83" max="100" class="w-full h-3 rounded-full overflow-hidden"></progress>
+                            <p class="text-[11px] text-[#a8987a]">(83% Concluído)</p>
+                        </article>
+
+                        <!-- Orbes (Orçamento & Metas) + Trilha Central -->
+                        <div class="grid grid-cols-1 sm:grid-cols-3 items-center gap-4 pt-2">
+
+                            <!-- Orbe de Orçamento (84%) -->
+                            <figure class="flex flex-col items-center">
+                                <div class="orb-container flex items-center justify-center">
+                                    <span class="orb-fill-red" aria-hidden="true"></span>
+                                    <span class="orb-glass" aria-hidden="true"></span>
+                                    <strong
+                                        class="relative z-30 font-rpg text-2xl font-bold text-white drop-shadow">84%</strong>
+                                </div>
+                                <figcaption
+                                    class="mt-2 px-3 py-1 rounded bg-[#241e18] border border-[#5c492e] text-xs font-medium text-[#f3e5ab]">
+                                    Orbe de Orçamento
+                                </figcaption>
+                            </figure>
+
+                            <!-- Mapa / Trilha de Progresso -->
+                            <figure class="bg-[#2a2218] border-2 border-[#6e5735] rounded p-3 text-center space-y-2">
+                                <div class="flex items-center justify-between text-[#d4af37] px-2">
+                                    <i class="fa-solid fa-person-hiking text-xl" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-route text-lg text-[#a8987a]" aria-hidden="true"></i>
+                                    <i class="fa-solid fa-landmark-dome text-xl text-[#f59e0b]" aria-hidden="true"></i>
+                                </div>
+                                <figcaption class="text-[11px] font-semibold text-[#f3e5ab] leading-tight">
+                                    Independência Financeira
+                                </figcaption>
+                            </figure>
+
+                            <!-- Orbe de Metas (62%) -->
+                            <figure class="flex flex-col items-center">
+                                <div class="orb-container flex items-center justify-center">
+                                    <span class="orb-fill-blue" aria-hidden="true"></span>
+                                    <span class="orb-glass" aria-hidden="true"></span>
+                                    <strong
+                                        class="relative z-30 font-rpg text-2xl font-bold text-white drop-shadow">62%</strong>
+                                </div>
+                                <figcaption
+                                    class="mt-2 px-3 py-1 rounded bg-[#241e18] border border-[#5c492e] text-xs font-medium text-[#f3e5ab]">
+                                    Orbe de Metas
+                                </figcaption>
+                            </figure>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SEÇÃO 2: MISSÕES e METAS ATIVAS -->
+                <section aria-labelledby="titulo-missoes" class="rpg-panel overflow-hidden">
+                    <header class="rpg-panel-header px-4 py-3 flex items-center gap-2">
+                        <i class="fa-solid fa-scroll text-[#c89d54]" aria-hidden="true"></i>
+                        <h2 id="titulo-missoes" class="font-rpg text-sm font-bold text-[#f3e5ab] tracking-wide">Missões
+                            &amp; Metas Ativas</h2>
+                    </header>
+
+                    <ul class="p-4 space-y-3">
+                        <!-- Missão 1 -->
+                        <li>
+                            <article
+                                class="bg-[#1b1713] border border-[#4a3c28] rounded p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-check-double text-[#4ade80]" aria-hidden="true"></i>
+                                    <div>
+                                        <h3 class="text-xs font-bold text-[#f3e5ab]">Missão Diária</h3>
+                                        <p class="text-[11px] text-[#a8987a]">Registrar Gasto</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-[#4ade80]">(Concluído +50 XP)</span>
+                            </article>
+                        </li>
+
+                        <!-- Missão 2 -->
+                        <li>
+                            <article
+                                class="bg-[#1b1713] border border-[#4a3c28] rounded p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-check text-[#f59e0b]" aria-hidden="true"></i>
+                                    <div>
+                                        <h3 class="text-xs font-bold text-[#f3e5ab]">Missão Semanal</h3>
+                                        <p class="text-[11px] text-[#a8987a]">R$ 150 em Investimento</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-[#f59e0b]">+150 XP, +20 GP</span>
+                            </article>
+                        </li>
+
+                        <!-- Missão 3 -->
+                        <li>
+                            <article
+                                class="bg-[#1b1713] border border-[#4a3c28] rounded p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                                <div class="flex items-center gap-3">
+                                    <i class="fa-solid fa-khanda text-[#dc2626]" aria-hidden="true"></i>
+                                    <div>
+                                        <h3 class="text-xs font-bold text-[#f3e5ab]">Grande Desafio</h3>
+                                        <p class="text-[11px] text-[#a8987a]">Masmorra das Dívidas - Liquidar Cartão</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold text-[#f3e5ab]">92% Concluído</span>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+
+            </div>
+
+            <!-- COLUNA DIREITA (Estatísticas + Inventário) -->
+            <div class="xl:col-span-5 flex flex-col gap-6">
+
+                <!-- SEÇÃO 3: ESTATÍSTICAS e GRÁFICOS -->
+                <section aria-labelledby="titulo-estatisticas" class="rpg-panel overflow-hidden">
+                    <header class="rpg-panel-header px-4 py-3 flex items-center gap-2">
+                        <i class="fa-solid fa-chart-column text-[#c89d54]" aria-hidden="true"></i>
+                        <h2 id="titulo-estatisticas" class="font-rpg text-sm font-bold text-[#f3e5ab] tracking-wide">
+                            Estatísticas &amp; Gráficos</h2>
+                    </header>
+
+                    <div class="p-4 space-y-4">
+                        <h3 class="text-xs font-medium text-[#e6dcc8]">Fluxo de Caixa (Renda vs Gastos)</h3>
+
+                        <!-- Gráfico SVG semântico -->
+                        <figure class="bg-[#12100e] border border-[#3d3121] rounded p-3">
+                            <svg viewBox="0 0 300 120" class="w-full h-36 overflow-visible" role="img"
+                                aria-label="Gráfico de linha comparando renda e gastos nos últimos meses">
+                                <!-- Linhas de grade -->
+                                <line x1="0" y1="30" x2="300" y2="30" stroke="#2a231b" stroke-width="1" />
+                                <line x1="0" y1="60" x2="300" y2="60" stroke="#2a231b" stroke-width="1" />
+                                <line x1="0" y1="90" x2="300" y2="90" stroke="#2a231b" stroke-width="1" />
+
+                                <!-- Linha de Renda (Dourada) -->
+                                <polyline fill="none" stroke="#f59e0b" stroke-width="2.5"
+                                    points="10,95 65,88 120,65 175,68 230,30 285,38" />
+                                <!-- Linha de Gastos (Vermelha) -->
+                                <polyline fill="none" stroke="#dc2626" stroke-width="2.5"
+                                    points="10,105 65,98 120,96 175,78 230,72 285,82" />
+                            </svg>
+                            <figcaption class="flex items-center justify-end gap-4 text-[10px] text-[#a8987a] mt-2">
+                                <span class="flex items-center gap-1"><i
+                                        class="fa-solid fa-circle text-[#f59e0b] text-[7px]"></i> Renda</span>
+                                <span class="flex items-center gap-1"><i
+                                        class="fa-solid fa-circle text-[#dc2626] text-[7px]"></i> Gastos</span>
+                            </figcaption>
+                        </figure>
+
+                        <!-- Taxa de Poupança -->
+                        <footer class="flex items-center gap-3 pt-2 border-t border-[#3d3121]">
+                            <i class="fa-solid fa-sack-dollar text-xl text-[#f59e0b]" aria-hidden="true"></i>
+                            <div>
+                                <p class="text-xs font-semibold text-[#f3e5ab]">Taxa de Poupança Mensal</p>
+                                <p class="text-xs text-[#4ade80]">+14.2% <span class="text-[#a8987a]">em relação ao mês
+                                        anterior</span></p>
+                            </div>
+                        </footer>
+                    </div>
+                </section>
+
+                <!-- SEÇÃO 4: INVENTÁRIO DE ATIVOS -->
+                <section aria-labelledby="titulo-inventario" class="rpg-panel overflow-hidden">
+                    <header class="rpg-panel-header px-4 py-3 flex items-center gap-2">
+                        <i class="fa-solid fa-box-open text-[#c89d54]" aria-hidden="true"></i>
+                        <h2 id="titulo-inventario" class="font-rpg text-sm font-bold text-[#f3e5ab] tracking-wide">
+                            Inventário de Ativos</h2>
+                    </header>
+
+                    <ul class="p-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <!-- Ativo 1 -->
+                        <li>
+                            <article class="bg-[#1b1713] border border-[#5c492e] rounded p-3 flex items-center gap-3">
+                                <span
+                                    class="w-10 h-10 rounded bg-[#2a2218] border border-[#c89d54] flex items-center justify-center text-[#f59e0b] shrink-0">
+                                    <i class="fa-solid fa-sack-dollar" aria-hidden="true"></i>
+                                </span>
+                                <div>
+                                    <h3 class="text-xs font-semibold text-[#e6dcc8]">Reserva de Emergência</h3>
+                                    <p class="text-xs font-bold text-[#f3e5ab]">R$ 8.200</p>
+                                </div>
+                            </article>
+                        </li>
+
+                        <!-- Ativo 2 -->
+                        <li>
+                            <article class="bg-[#1b1713] border border-[#5c492e] rounded p-3 flex items-center gap-3">
+                                <span
+                                    class="w-10 h-10 rounded bg-[#2a2218] border border-[#c89d54] flex items-center justify-center text-[#dc2626] shrink-0">
+                                    <i class="fa-solid fa-scroll" aria-hidden="true"></i>
+                                </span>
+                                <div>
+                                    <h3 class="text-xs font-semibold text-[#e6dcc8]">Tesouro Direto</h3>
+                                    <p class="text-xs font-bold text-[#f3e5ab]">R$ 4.150</p>
+                                </div>
+                            </article>
+                        </li>
+
+                        <!-- Ativo 3 -->
+                        <li>
+                            <article class="bg-[#1b1713] border border-[#5c492e] rounded p-3 flex items-center gap-3">
+                                <span
+                                    class="w-10 h-10 rounded bg-[#2a2218] border border-[#c89d54] flex items-center justify-center text-[#d4af37] shrink-0">
+                                    <i class="fa-solid fa-shield" aria-hidden="true"></i>
+                                </span>
+                                <div>
+                                    <h3 class="text-xs font-semibold text-[#e6dcc8]">Ações &amp; FIIs</h3>
+                                    <p class="text-xs font-bold text-[#f3e5ab]">R$ 2.500</p>
+                                </div>
+                            </article>
+                        </li>
+
+                        <!-- Ativo 4 -->
+                        <li>
+                            <article class="bg-[#1b1713] border border-[#5c492e] rounded p-3 flex items-center gap-3">
+                                <span
+                                    class="w-10 h-10 rounded bg-[#2a2218] border border-[#c89d54] flex items-center justify-center text-[#38bdf8] shrink-0">
+                                    <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                                </span>
+                                <div>
+                                    <h3 class="text-xs font-semibold text-[#e6dcc8]">Meta: Viagem 2027</h3>
+                                    <p class="text-xs font-bold text-[#f3e5ab]">R$ 2.000</p>
+                                </div>
+                            </article>
+                        </li>
+                    </ul>
+                </section>
+
+            </div>
+
+        </main>
+    </div>
+
+</body>
+
+</html>

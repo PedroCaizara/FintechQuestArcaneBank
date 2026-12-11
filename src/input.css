@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-rpg: "Cinzel", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+/* FUNDO E TIPOGRAFIA BASE */
+body {
+  font-family: var(--font-sans);
+  background-color: #12100e;
+  background-image:
+    radial-gradient(circle at 50% 0%, #262019 0%, #12100e 60%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.01) 0px, rgba(255, 255, 255, 0.01) 2px, transparent 2px, transparent 6px);
+  color: #e6dcc8;
+}
+
+.font-rpg {
+  font-family: var(--font-rpg);
+}
+
+/* PAINÉIS ESTILO MOLDURA DE FERRO / PERGAMINHO ESCURO */
+.rpg-panel {
+  background: linear-gradient(180deg, #211d18 0%, #15120f 100%);
+  border: 2px solid #5c492e;
+  box-shadow:
+    inset 0 0 0 1px #2e2417,
+    inset 0 0 22px rgba(0, 0, 0, 0.85),
+    0 6px 14px rgba(0, 0, 0, 0.65);
+  border-radius: 6px;
+}
+
+.rpg-panel-header {
+  border-bottom: 1px solid #4a3c28;
+  background: linear-gradient(90deg, rgba(110, 87, 53, 0.28) 0%, rgba(23, 20, 17, 0.1) 100%);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.6);
+}
+
+/* ESTILIZAÇÃO DAS TAGS SEMÂNTICAS <progress> (XP e Meta Principal) */
+progress {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: #0d0b0a;
+  border: 1px solid #5c492e;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* Fundo da barra no Chrome/Edge/Safari */
+progress::-webkit-progress-bar {
+  background-color: #0d0b0a;
+}
+
+/* Barra de XP na Sidebar (Dourada) */
+aside progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #92400e 0%, #d97706 60%, #fbbf24 100%);
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.5);
+}
+
+aside progress::-moz-progress-bar {
+  background: linear-gradient(90deg, #92400e 0%, #d97706 60%, #fbbf24 100%);
+}
+
+/* Barra da Meta Principal na Jornada (Carmesim / Rubi) */
+main progress::-webkit-progress-value {
+  background: linear-gradient(90deg, #7f1d1d 0%, #dc2626 65%, #f87171 100%);
+  box-shadow: 0 0 10px rgba(220, 38, 38, 0.6);
+}
+
+main progress::-moz-progress-bar {
+  background: linear-gradient(90deg, #7f1d1d 0%, #dc2626 65%, #f87171 100%);
+}
+
+/* ORBES DE VIDA (ORÇAMENTO) E MANA (METAS) */
+.orb-container {
+  width: 132px;
+  height: 132px;
+  border-radius: 9999px;
+  background: radial-gradient(circle at 50% 50%, #1a1512 0%, #090807 100%);
+  border: 4px solid #6e5735;
+  box-shadow:
+    0 0 0 2px #261e13,
+    inset 0 0 24px #000,
+    0 6px 16px rgba(0, 0, 0, 0.9);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Líquido Vermelho — Orbe de Orçamento */
+.orb-fill-red {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 84%;
+  background: linear-gradient(180deg, #ef4444 0%, #b91c1c 45%, #450a0a 100%);
+  border-top: 2px solid #fca5a5;
+  box-shadow: 0 -4px 18px rgba(239, 68, 68, 0.75);
+  z-index: 10;
+}
+
+/* Líquido Azul — Orbe de Metas */
+.orb-fill-blue {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 62%;
+  background: linear-gradient(180deg, #3b82f6 0%, #1d4ed8 45%, #172554 100%);
+  border-top: 2px solid #93c5fd;
+  box-shadow: 0 -4px 18px rgba(59, 130, 246, 0.75);
+  z-index: 10;
+}
+
+/* INTERATIVIDADE DE LEVE NOS SLOTS DE INVENTÁRIO E MISSÕES */
+main article {
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+main section:not(:first-child) article:hover,
+main div:last-child section:last-child article:hover {
+  border-color: #c89d54;
+  box-shadow: 0 0 12px rgba(200, 157, 84, 0.18);
+  transform: translateY(-1px);
+}
+
+/* BARRA DE ROLAGEM CUSTOMIZADA */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12100e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a3c28;
+  border-radius: 4px;
+  border: 1px solid #261e13;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6e5735;
+}
